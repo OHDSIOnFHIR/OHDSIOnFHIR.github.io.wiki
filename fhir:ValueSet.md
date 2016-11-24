@@ -4,7 +4,7 @@
 ```xml
 <ValueSet xmlns="http://hl7.org/fhir">
    <id value="313217-standard-concept"/>
-   <url value="http://ohsdi.org/cdm/ValueSet/313217-standard-concept"/>
+   <url value="http://ohdsi.org/cdm/ValueSet/313217-standard-concept"/>
    <version value="ohdsi-cdm-v5"/>
    <name value="313217-standard-concept"/>
    <status value="active"/>
@@ -54,7 +54,7 @@
 ```xml
 <ValueSet xmlns="http://hl7.org/fhir">
    <id value="313217-mapped-from"/>
-   <url value="http://ohsdi.org/cdm/ValueSet/313217-mapped-from"/>
+   <url value="http://ohdsi.org/cdm/ValueSet/313217-mapped-from"/>
    <version value="ohdsi-cdm-v5"/>
    <name value="313217-mapped-from"/>
    <status value="active"/>
