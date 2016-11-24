@@ -1,5 +1,5 @@
 
-## An ConceptMap Instance Example
+## An OHDSI ConceptMap Instance Example
 
 ```xml
 <ConceptMap xmlns="http://hl7.org/fhir">
