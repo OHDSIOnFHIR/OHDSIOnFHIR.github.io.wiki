@@ -49,7 +49,7 @@
 
 ```
 
-## An OHDSI ValueSet Instance Example - 313217-standard-concept
+## An OHDSI ValueSet Instance Example - 313217-mapped-from
 
 ```xml
 <ValueSet xmlns="http://hl7.org/fhir">
