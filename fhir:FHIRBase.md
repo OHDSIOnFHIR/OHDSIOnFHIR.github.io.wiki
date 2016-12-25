@@ -3,6 +3,12 @@
 
 ```xml
 
+$ sudo apt-get update
+$ sudo apt-get -y upgrade
+$ sudo apt-get install postgresql-contrib-9.5 postgresql-9.5-plv8  -qq -y
+$ psql -c "CREATE USER \"fhirserver\" WITH PASSWORD 'fhirserver'"
+$ psql -c 'CREATE DATABASE fhirbase;' -U fhirserver
+$ cd /etc/postgresql/9.5/main/postgresql.conf
 $ sudo -u postgres psql -c "ALTER USER postgres PASSWORD 'postgres';"
 
 
