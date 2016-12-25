@@ -1,11 +1,11 @@
 
 ## Notes
-'''xml
+```xml
 
 $ sudo -u postgres psql -c "ALTER USER postgres PASSWORD 'postgres';"
 
 
-'''
+```
 
 
 ## Userful Links
