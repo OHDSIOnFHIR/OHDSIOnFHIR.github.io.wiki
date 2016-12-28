@@ -44,3 +44,5 @@ coffee  utils/generate_schema.coffee -n  | psql fhirbase
 * https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04
 * https://www.rosehosting.com/blog/how-to-install-pip-on-ubuntu-16-04/
 * http://www.postgresqlstudio.org/
+* https://github.com/google/gson
+* https://blog.codeship.com/unleash-the-power-of-storing-json-in-postgres/
