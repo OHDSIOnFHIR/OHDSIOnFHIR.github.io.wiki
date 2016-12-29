@@ -46,3 +46,4 @@ coffee  utils/generate_schema.coffee -n  | psql fhirbase
 * http://www.postgresqlstudio.org/
 * https://github.com/google/gson
 * https://blog.codeship.com/unleash-the-power-of-storing-json-in-postgres/
+* http://www.cmwolfe.net/2015/01/04/postgres_94_json/
