@@ -37,6 +37,19 @@ export DATABASE_URL=postgres://fb:fb@localhost:5432/fhirbase
 coffee  utils/generate_schema.coffee -n  | psql fhirbase
 ```
 
+## JSON and SQL
+
+```xml
+
+SELECT jsonb_array_elements(jsonb_array_elements (conceptmap.resource->'group')-> 'element')->>'code'  as sourceCode, 
+jsonb_array_elements(jsonb_array_elements (conceptmap.resource->'group')-> 'element')->'target' as targetCode
+from conceptmap ;
+
+
+
+```
+
+
 
 ## Userful Links
 * https://fhirbase.github.io/index.html
