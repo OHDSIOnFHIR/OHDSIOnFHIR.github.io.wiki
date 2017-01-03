@@ -23,3 +23,5 @@
 * http://askubuntu.com/questions/549674/help-connecting-ubuntu-server-14-04-vm-postgres-to-postgresql-workbench-on-local
 * https://linuxconfig.org/how-to-find-ip-address-on-linux
 * http://askubuntu.com/questions/51925/how-do-i-configure-a-new-ubuntu-installation-to-accept-ssh-connections
+* http://www.javabrahman.com/eclipse-plugins/how-to-setup-a-jpa-project-with-a-data-connection-for-mysql-in-eclipse/
+* http://shengwangi.blogspot.com/2014/12/how-to-create-java-classes-from-tables.html
