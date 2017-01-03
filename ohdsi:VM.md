@@ -10,7 +10,8 @@
  * sudo apt-get update
  * sudo apt-get install openssh-server
  * sudo ufw allow 22
-
+* two VMs
+ * ssh -N -L 5431:localhost:5432 fhir-server@ipaddress
 
 ## Useful Links
 * http://postgresapp.com
