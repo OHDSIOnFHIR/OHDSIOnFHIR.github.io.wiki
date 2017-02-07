@@ -8,3 +8,4 @@
 * XNAT XML Schema: https://central.xnat.org/schemas/xnat/xnat.xsd
 * ImageJ: https://imagej.nih.gov/ij/index.html
 * MITK: http://docs.mitk.org/nightly/index.html
+* Software Nifty: http://cmictig.cs.ucl.ac.uk/research/software/software-nifty
