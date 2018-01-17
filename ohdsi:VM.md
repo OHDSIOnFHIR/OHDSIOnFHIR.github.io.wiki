@@ -1,5 +1,6 @@
 ## Notes in 2018
 * BoxManage internalcommands sethduuid ohdsi-in-a-box.vdi
+* https://www.anaconda.com/download/#macos
 
 ```xml
 wget https://cran.rstudio.com/src/base/R-3/R-3.2.2.tar.gz
