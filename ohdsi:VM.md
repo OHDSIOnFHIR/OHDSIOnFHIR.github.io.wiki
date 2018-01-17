@@ -1,3 +1,5 @@
+## Notes in 2018
+* BoxManage internalcommands sethduuid ohdsi-in-a-box.vdi
 
 
 ## Notes
