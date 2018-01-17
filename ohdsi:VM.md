@@ -1,7 +1,7 @@
 ## Notes in 2018
 * BoxManage internalcommands sethduuid ohdsi-in-a-box.vdi
 
-`xml
+```xml
 wget https://cran.rstudio.com/src/base/R-3/R-3.2.2.tar.gz
 tar xvf R-3.2.2.tar.gz
 cd R-3.2.2
@@ -27,7 +27,7 @@ R --version
 
 
 
-'
+```
 
 
 
